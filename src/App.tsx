@@ -1,244 +1,193 @@
 import Header from "./Header.tsx";
 import Footer from "./Footer.tsx";
+import CourseSectionItem from "./CourseSectionItem.tsx";
 
 function App() {
   return <>
     <Header/>
-    <div className="mt-[56px] mb-[64px] flex flex-row items-start">
+    <div className="w-[1376px] mx-auto">
+      <div className="relative w-[1376px] h-[194px] overflow-hidden mt-[54px] rounded-lg border border-[#232627] bg-black">
+        <img className="absolute left-0 top-0 w-full h-full object-cover blur-xl" src="/image%20205.png" alt="img" />
 
-      <div className="flex flex-col gap-6 ">
-        <div className="w-81.5 h-25 rounded-lg border border-[#232627] flex flex-row items-center p-15.75">
-          <img className='w-11 h-11 object-cover' src="/graduation-cap.3%201.svg" alt="icon"/>
-          <h1 className="font-bold text-white text-[32px]">O‘rganish</h1>
-        </div>
+        <div className="relative flex flex-row justify-between w-full h-full p-8">
 
-        <div className="w-83.5 h-full rounded-lg bg-[#1A1D1F] ">
-          <div className="flex flex-row p-5 gap-44.75">
-            <h4 className="text-[18px] font-medium">Filter</h4>
-            <h4 className="text-[#1C92E0] font-normal text-[16px]">Tozalash</h4>
-          </div>
-          <div className="">
-            <p className="font-medium text-[#F7F9FA99]/60 text-[12px] pt-6 pl-5">Darajani tanlang:</p>
-            <div className="w-[286px] h-[54px] rounded-lg text-[#15181A] border bg-[#15181A] border-[#232627] flex flex-row items-center gap-[160px] pl-4 ml-5 mt-4">
-              <h4 className="font-medium text-[#F7F9FA] text-[16px]">Barchasi</h4>
-              <img className="h-6 w-6 rotate-180" src="/arrow-up.svg" alt="icon"/>
-            </div>
-          </div>
+          <div className="flex flex-col justify-between h-full">
+            <div className="flex flex-col gap-2">
+              <h1 className="font-bold text-[32px] text-white">Shaxmat donalari bilan tanishuv</h1>
 
-          <div className="">
-            <p className="font-medium text-[#F7F9FA99]/60 text-[12px] pt-6 pl-5">Darajani tanlang:</p>
-            <div className="w-[286px] h-[54px] rounded-lg text-[#15181A] border bg-[#15181A] border-[#232627] flex flex-row items-center gap-[160px] pl-4 ml-5 mt-4">
-              <h4 className="font-medium text-[#F7F9FA] text-[16px]">Barchasi</h4>
-              <img className="h-6 w-6 rotate-180" src="/arrow-up.svg" alt="icon"/>
-            </div>
-          </div>
-
-          <div className="">
-            <p className="font-medium text-[#F7F9FA99]/60 text-[12px] pt-6 pl-5">Darajani tanlang:</p>
-            <div className="w-[286px] h-[54px] rounded-lg text-[#15181A] border bg-[#15181A] border-[#232627] flex flex-row items-center gap-[160px] pl-4 ml-5 mt-4">
-              <h4 className="font-medium text-[#F7F9FA] text-[16px]">Barchasi</h4>
-              <img className="h-6 w-6 rotate-180" src="/arrow-up.svg" alt="icon"/>
-            </div>
-          </div>
-
-          <div className="">
-            <p className="font-medium text-[#F7F9FA99]/60 text-[12px] pt-6 pl-5">Darajani tanlang:</p>
-            <div className="w-[286px] h-[54px] rounded-lg text-[#15181A] border bg-[#15181A] border-[#232627] flex flex-row items-center gap-4 pl-[11px] ml-5 mb-4 mt-4">
-              <img className="h-10 w-10 rotate-180" src="/star-empty.svg" alt="icon"/>
-              <img className="h-10 w-10 rotate-180" src="/star-empty.svg" alt="icon"/>
-              <img className="h-10 w-10 rotate-180" src="/star-empty.svg" alt="icon"/>
-              <img className="h-10 w-10 rotate-180" src="/star-empty.svg" alt="icon"/>
-              <img className="h-10 w-10 rotate-180" src="/star-empty.svg" alt="icon"/>
-            </div>
-          </div>
-
-        </div>
-      </div>
-      <div>
-        <div className='border border-[#232627] bg-[#15181A] w-[676px] h-[52px] rounded-lg flex flex-row items-center gap-[6px] ml-6'>
-          <img className="w-6 h-6 ml-4" src="/search.svg" alt=""/>
-          <input className="w-[676px] h-[52px] border-none outline-none" type="text" placeholder="Izlash"/>
-        </div>
-        <div className="ml-[17px] mt-6">
-
-          <div className="w-[676px] h-[189px] rounded-lg bg-[#1A1D1F] flex flex-row">
-            <div className="pl-6 pt-6 pb-6">
-              <img className="w-[185px] h-[141px]" src="/Frame%2036445.png" alt="img"/>
-            </div>
-            <div>
-
-            </div>
-            <div className="ml-5 font-normal text-[#F7F9FA99]/60 text-[14px]">
-              <h2 className="font-bold text-[20px] text-white mt-6 ">Shoxga hujum qilish</h2>
-              <p>Andre Konfutsiy</p>
-              <div className="mt-4">
-                <p className="line-through decoration-red-500 font-normal text-[#F7F9FAA3]/64 text-[12px]">205 000.00 uzs</p>
-                <h3 className="font-bold text-[16px] text-[#82CC27]">96 000.00 uzs</h3>
-                <div className="flex flex-row gap-3 mb-[24px] items-center">
-
-                  <div className="flex flex-row items-center gap-0.5">
-                    <img src="/Difficulty%20level.svg" alt="icon"/>
-                    <p className="font-normal text-[14px] text-[#F7F9FA99]/60">Boshlang‘ich</p>
-                  </div>
-
-                  <div className="w-px h-5 bg-[#3D4549]"></div>
-
-                  <div className="flex flex-row items-center gap-0.5">
-                    <img src="/icons8-student_center%201.svg" alt="icon"/>
-                    <p className="font-normal text-[14px] text-[#F7F9FA99]/60">5 ta bo‘lim‘ich</p>
-                  </div>
-
-                  <div className="w-px h-5 bg-[#3D4549]"></div>
-
-                  <div className="flex flex-row items-center gap-0.5">
-                    <img src="/grid%201.svg" alt="icon"/>
-                    <p className="font-normal text-[14px] text-[#F7F9FA99]/60">Strategiya</p>
-                  </div>
-
-                  <img className="mt-auto" src="/heart-outline.svg" alt="icon"/>
+              <div className="flex flex-row items-center gap-2">
+                <div className="flex flex-row items-center gap-3">
+                  <img className="w-[28px] h-[28px]" src="/cash-outline%201.svg" alt="icon" />
+                  <h3 className="font-bold text-[20px] text-white">55 000.00 uzs</h3>
                 </div>
+                <p className="line-through decoration-red-500 font-normal text-[#F7F9FAA3]/64 text-[14px]">160 000.00 uzs</p>
+              </div>
+            </div>
 
+            <div className="flex flex-row items-center gap-4">
+              <div className="flex flex-row items-center gap-1">
+                <img className="w-6 h-6" src="/Difficulty%20level.svg" alt="icon" />
+                <p className="font-normal text-[14px] text-[#F7F9FA99]/60">Boshlang‘ich</p>
+              </div>
+
+              <div className="flex flex-row items-center gap-1">
+                <img className="w-6 h-6" src="/icons8-student_center%201.svg" alt="icon" />
+                <p className="font-normal text-[14px] text-[#F7F9FA99]/60">4 ta bo‘lim</p>
+              </div>
+
+              <div className="flex flex-row items-center gap-1">
+                <img className="w-6 h-6" src="/play%201.svg" alt="icon" />
+                <p className="font-normal text-[14px] text-[#F7F9FA99]/60">24 ta dars</p>
               </div>
             </div>
           </div>
 
-          <div className="w-[676px] mt-5 h-[189px] rounded-lg bg-[#1A1D1F] flex flex-row">
-            <div className="pl-6 pt-6 pb-6">
-              <img className="w-[185px] h-[141px]" src="/Frame%2036445.png" alt="img"/>
-            </div>
-            <div>
+          <div className="flex flex-col items-end justify-between h-full pt-2">
+            <div className="flex flex-row items-center gap-2 mr-3.5">
+              <div className="flex flex-row gap-1">
+                <img className="w-[28px] h-[28px]" src="/star-filled.svg" alt="icon" />
+                <img className="w-[28px] h-[28px]" src="/star-filled.svg" alt="icon" />
+                <img className="w-[28px] h-[28px]" src="/star-filled.svg" alt="icon" />
+                <img className="w-[28px] h-[28px]" src="/star-filled.svg" alt="icon" />
+                <img className="w-[28px] h-[28px]" src="/star-empty.svg" alt="icon" />
+              </div>
 
-            </div>
-            <div className="ml-5 font-normal text-[#F7F9FA99]/60 text-[14px]">
-              <h2 className="font-bold text-[20px] text-white mt-6 ">Shoxga hujum qilish</h2>
-              <p>Andre Konfutsiy</p>
-              <div className="mt-4">
-                <p className="line-through decoration-red-500 font-normal text-[#F7F9FAA3]/64 text-[12px]">205 000.00 uzs</p>
-                <h3 className="font-bold text-[16px] text-[#82CC27]">96 000.00 uzs</h3>
-                <div className="flex flex-row gap-3 mb-[24px] items-center">
+              <div className="w-px h-4 bg-[#3D4549]"></div>
 
-                  <div className="flex flex-row items-center gap-0.5">
-                    <img src="/Difficulty%20level.svg" alt="icon"/>
-                    <p className="font-normal text-[14px] text-[#F7F9FA99]/60">Boshlang‘ich</p>
-                  </div>
-
-                  <div className="w-px h-5 bg-[#3D4549]"></div>
-
-                  <div className="flex flex-row items-center gap-0.5">
-                    <img src="/icons8-student_center%201.svg" alt="icon"/>
-                    <p className="font-normal text-[14px] text-[#F7F9FA99]/60">5 ta bo‘lim‘ich</p>
-                  </div>
-
-                  <div className="w-px h-5 bg-[#3D4549]"></div>
-
-                  <div className="flex flex-row items-center gap-0.5">
-                    <img src="/grid%201.svg" alt="icon"/>
-                    <p className="font-normal text-[14px] text-[#F7F9FA99]/60">Strategiya</p>
-                  </div>
-
-                  <img className="mt-auto" src="/heart-outline.svg" alt="icon"/>
-                </div>
-
+              <div className="flex flex-row items-baseline gap-1">
+                <h4 className="font-medium text-[20px] text-white">4.0</h4>
+                <p className="font-normal text-[14px] text-[#6d7274]">(234 ta izoh)</p>
               </div>
             </div>
-          </div>
 
-          <div className="w-[676px] mt-5 h-[189px] rounded-lg bg-[#1A1D1F] flex flex-row">
-            <div className="pl-6 pt-6 pb-6">
-              <img className="w-[185px] h-[141px]" src="/Frame%2036445.png" alt="img"/>
-            </div>
-            <div>
+            <div className="flex flex-row gap-4">
+              <div className="w-[250px] h-[50px] rounded-lg bg-[#1C92E0] flex items-center justify-center">
+                <h4 className="font-medium text-[16px] text-white">Kursni sotib olish</h4>
+              </div>
 
-            </div>
-            <div className="ml-5 font-normal text-[#F7F9FA99]/60 text-[14px]">
-              <h2 className="font-bold text-[20px] text-white mt-6 ">Shoxga hujum qilish</h2>
-              <p>Andre Konfutsiy</p>
-              <div className="mt-4">
-                <p className="line-through decoration-red-500 font-normal text-[#F7F9FAA3]/64 text-[12px]">205 000.00 uzs</p>
-                <h3 className="font-bold text-[16px] text-[#82CC27]">96 000.00 uzs</h3>
-                <div className="flex flex-row gap-3 mb-[24px] items-center">
+              <div className="w-[50px] h-[50px] rounded-lg border border-white/30 bg-white/10 flex items-center justify-center">
+                <img src="/heart-outline.svg" alt="icon" />
+              </div>
 
-                  <div className="flex flex-row items-center gap-0.5">
-                    <img src="/Difficulty%20level.svg" alt="icon"/>
-                    <p className="font-normal text-[14px] text-[#F7F9FA99]/60">Boshlang‘ich</p>
-                  </div>
-
-                  <div className="w-px h-5 bg-[#3D4549]"></div>
-
-                  <div className="flex flex-row items-center gap-0.5">
-                    <img src="/icons8-student_center%201.svg" alt="icon"/>
-                    <p className="font-normal text-[14px] text-[#F7F9FA99]/60">5 ta bo‘lim‘ich</p>
-                  </div>
-
-                  <div className="w-px h-5 bg-[#3D4549]"></div>
-
-                  <div className="flex flex-row items-center gap-0.5">
-                    <img src="/grid%201.svg" alt="icon"/>
-                    <p className="font-normal text-[14px] text-[#F7F9FA99]/60">Strategiya</p>
-                  </div>
-
-                  <img className="mt-auto" src="/heart-outline.svg" alt="icon"/>
-                </div>
-
+              <div className="w-[50px] h-[50px] rounded-lg border border-white/30 bg-white/10 flex items-center justify-center">
+                <img src="/share.svg" alt="icon" />
               </div>
             </div>
-          </div>
-
-          <div className="w-[676px] mt-5 h-[189px] rounded-lg bg-[#1A1D1F] flex flex-row">
-            <div className="pl-6 pt-6 pb-6">
-              <img className="w-[185px] h-[141px]" src="/Frame%2036445.png" alt="img"/>
-            </div>
-            <div>
-
-            </div>
-            <div className="ml-5 font-normal text-[#F7F9FA99]/60 text-[14px]">
-              <h2 className="font-bold text-[20px] text-white mt-6 ">Shoxga hujum qilish</h2>
-              <p>Andre Konfutsiy</p>
-              <div className="mt-4">
-                <p className="line-through decoration-red-500 font-normal text-[#F7F9FAA3]/64 text-[12px]">205 000.00 uzs</p>
-                <h3 className="font-bold text-[16px] text-[#82CC27]">96 000.00 uzs</h3>
-                <div className="flex flex-row gap-3 mb-[24px] items-center">
-
-                  <div className="flex flex-row items-center gap-0.5">
-                    <img src="/Difficulty%20level.svg" alt="icon"/>
-                    <p className="font-normal text-[14px] text-[#F7F9FA99]/60">Boshlang‘ich</p>
-                  </div>
-
-                  <div className="w-px h-5 bg-[#3D4549]"></div>
-
-                  <div className="flex flex-row items-center gap-0.5">
-                    <img src="/icons8-student_center%201.svg" alt="icon"/>
-                    <p className="font-normal text-[14px] text-[#F7F9FA99]/60">5 ta bo‘lim‘ich</p>
-                  </div>
-
-                  <div className="w-px h-5 bg-[#3D4549]"></div>
-
-                  <div className="flex flex-row items-center gap-0.5">
-                    <img src="/grid%201.svg" alt="icon"/>
-                    <p className="font-normal text-[14px] text-[#F7F9FA99]/60">Strategiya</p>
-                  </div>
-
-                  <img className="mt-auto" src="/heart-outline.svg" alt="icon"/>
-                </div>
-
-              </div>
-            </div>
-          </div>
-
-          <div className="w-[131px] h-[40px] bg-[#F7F9FA1A]/10 rounded-lg flex items-center justify-center mt-5 ml-[289px]">
-            <h4 className="font-medium text-[##F7F9FA] text-[16px]">Ko'proq</h4>
           </div>
 
         </div>
       </div>
+      <div className="flex flex-row mt-6">
+        <div className="w-[1018px] mt-[73px] bg-[#F7F9FA1A]">
+          <CourseSectionItem title="1. Asosiy donalar"/>
+          <CourseSectionItem title="2. Eng ko‘p foydalaniladigan donalar"/>
+          <CourseSectionItem title="3. Mot qilish oson bo‘lgan donalar"/>
+        </div>
+        <div className="ml-8 mt-[73px]">
+          <img className="w-[326px] h-[192px]" src="/Banners.png" alt="img"/>
+        </div>
+      </div>
+      <h3 className="font-bold text-[28px] text-[#F7F9FA] mt-[57px]">Kurs haqida izohlar</h3>
+      <div className="w-[1026px] h-auto pb-6 bg-[#1A1D1F] border border-[#1F272A] mt-[13px] mb-[64px] rounded-xl">
+        <div>
+          <div className="flex flex-row ">
+            <img className="w-12 h-12 mt-[25px] ml-5" src="/Merchants.png" alt="img"/>
+            <div>
+              <h4 className="font-medium mt-6 ml-2">Jasurbek Narzullayev</h4>
+              <div className="flex flex-row">
+                <p className="mt-[2px] ml-2">7 Sentyabr 2022 y. 19:52</p>
+                <div className="ml-3 flex flex-row gap-1">
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-empty.svg" alt="icon"/>
+                </div>
+                <img className="ml-[569px] mb-[26px]" src="/ellipsis-vertical%201.svg" alt="icon"/>
 
-      <div>
-        <img className="w-[326px] h-[192px] ml-6 " src="/Banners.png" alt="img"/>
-        <img className="w-[326px] h-[82px] ml-6 mt-6" src="/Donation.png" alt=""/>
+              </div>
+              <p className="m-0">2016 yilda Nyu-Yorkda Karjakin va Karlsen shaxmat toji uchun o'yinda uchrashishdi. Keyin Norvegiya chempioni tay-brekda g'alaba qozondi va chempionlik unvonini saqlab qoldi.26 noyabr kuni Karlsen va Karuana 12-o'yinni o'tkazishadi. Oq qismlarni amerikalik boshqaradi.</p>
+              <div className="w-[920px] h-[1px] bg-[#F7F9FA1A]/10 mt-3"></div>
+            </div>
+
+          </div>
+        </div>
+
+        <div>
+          <div className="flex flex-row ">
+            <img className="w-12 h-12 mt-[25px] ml-5" src="/Merchants.png" alt="img"/>
+            <div>
+              <h4 className="font-medium mt-6 ml-2">Jasurbek Narzullayev</h4>
+              <div className="flex flex-row">
+                <p className="mt-[2px] ml-2">7 Sentyabr 2022 y. 19:52</p>
+                <div className="ml-3 flex flex-row gap-1">
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-empty.svg" alt="icon"/>
+                </div>
+                <img className="ml-[569px] mb-[26px]" src="/ellipsis-vertical%201.svg" alt="icon"/>
+
+              </div>
+              <p className="m-0">2016 yilda Nyu-Yorkda Karjakin va Karlsen shaxmat toji uchun o'yinda uchrashishdi. Keyin Norvegiya chempioni tay-brekda g'alaba qozondi va chempionlik unvonini saqlab qoldi.26 noyabr kuni Karlsen va Karuana 12-o'yinni o'tkazishadi. Oq qismlarni amerikalik boshqaradi.</p>
+              <div className="w-[920px] h-[1px] bg-[#F7F9FA1A]/10 mt-3"></div>
+            </div>
+
+          </div>
+        </div>
+
+        <div>
+          <div className="flex flex-row ">
+            <img className="w-12 h-12 mt-[25px] ml-5" src="/Merchants.png" alt="img"/>
+            <div>
+              <h4 className="font-medium mt-6 ml-2">Jasurbek Narzullayev</h4>
+              <div className="flex flex-row">
+                <p className="mt-[2px] ml-2">7 Sentyabr 2022 y. 19:52</p>
+                <div className="ml-3 flex flex-row gap-1">
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-empty.svg" alt="icon"/>
+                </div>
+                <img className="ml-[569px] mb-[26px]" src="/ellipsis-vertical%201.svg" alt="icon"/>
+
+              </div>
+              <p className="m-0">2016 yilda Nyu-Yorkda Karjakin va Karlsen shaxmat toji uchun o'yinda uchrashishdi. Keyin Norvegiya chempioni tay-brekda g'alaba qozondi va chempionlik unvonini saqlab qoldi.26 noyabr kuni Karlsen va Karuana 12-o'yinni o'tkazishadi. Oq qismlarni amerikalik boshqaradi.</p>
+              <div className="w-[920px] h-[1px] bg-[#F7F9FA1A]/10 mt-3"></div>
+            </div>
+
+          </div>
+        </div>
+
+        <div>
+          <div className="flex flex-row ">
+            <img className="w-12 h-12 mt-[25px] ml-5" src="/Merchants.png" alt="img"/>
+            <div>
+              <h4 className="font-medium mt-6 ml-2">Jasurbek Narzullayev</h4>
+              <div className="flex flex-row">
+                <p className="mt-[2px] ml-2">7 Sentyabr 2022 y. 19:52</p>
+                <div className="ml-3 flex flex-row gap-1">
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-filled.svg" alt="icon"/>
+                  <img className="w-5 h-5 " src="/star-empty.svg" alt="icon"/>
+                </div>
+                <img className="ml-[569px] mb-[26px]" src="/ellipsis-vertical%201.svg" alt="icon"/>
+
+              </div>
+              <p className="m-0">2016 yilda Nyu-Yorkda Karjakin va Karlsen shaxmat toji uchun o'yinda uchrashishdi. Keyin Norvegiya chempioni tay-brekda g'alaba qozondi va chempionlik unvonini saqlab qoldi.26 noyabr kuni Karlsen va Karuana 12-o'yinni o'tkazishadi. Oq qismlarni amerikalik boshqaradi.</p>
+              <div className="w-[920px] h-[1px] bg-[#F7F9FA1A]/10 mt-3"></div>
+            </div>
+
+          </div>
+        </div>
       </div>
     </div>
     <Footer/>
   </>
 }
 
-export default App;
+export default App
